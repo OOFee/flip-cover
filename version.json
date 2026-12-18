@@ -1,0 +1,6 @@
+{
+  "versionCode": 3,
+  "versionName": "0.3",
+  "apk": "https://github.com/OOFee/flip-cover/releases/download/v3/flip-cover.apk",
+  "notes": "Self-updating app: Check for updates in the app, installs over the air"
+}
